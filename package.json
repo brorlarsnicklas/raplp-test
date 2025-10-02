@@ -1,0 +1,16 @@
+{
+  "name": "npm-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "raplp -f apis/dok-api.yaml -c DokRules -d test.json --dex"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@diggsweden/rest-api-profil-lint-processor": "file:diggsweden-rest-api-profil-lint-processor-v1.0.3-alpha.2.tgz"
+  }
+}
